@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Amethyst design tokens — editorial garden journal */
+  --color-ivory: #F5F1E8;
+  --color-ink: #1F241F;
+  --color-leaf: #2F4A38;
+  --color-amethyst: #5B3E6B;
+  --color-terracotta: #B4603F;
+  --color-sand: #DDD3C0;
+
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-dm-sans);
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-feature-settings: "cv01", "cv02", "cv03", "cv04", "cv11";
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-ink);
+}
+
+a {
+  color: var(--color-amethyst);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.skip-link {
+  @apply sr-only;
+}
+
+.skip-link:focus {
+  @apply static w-auto h-auto p-2 bg-leaf text-white rounded ml-4 mt-4 z-50;
+}
+
+/* Visible focus indicator for keyboard navigation */
+*:focus-visible {
+  outline: 2px solid var(--color-amethyst);
+  outline-offset: 2px;
+}

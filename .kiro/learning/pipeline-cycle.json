@@ -1,0 +1,17 @@
+{
+  "collectedAt": "2026-12-26T16:54:02.658Z",
+  "attributionMtime": 1798304042658.2473,
+  "circuitOpen": false,
+  "runsLastMinute": 1,
+  "indexedAt": "2026-12-25T16:48:29.586Z",
+  "runsFileMtime": 0,
+  "runsFileSize": 0,
+  "analyzedAt": "2026-12-25T16:48:29.646Z",
+  "trace": {
+    "errors": [],
+    "indexMs": 10,
+    "analyzeMs": 63,
+    "totalMs": 73,
+    "lastCompletedAt": "2026-12-25T16:48:29.652Z"
+  }
+}

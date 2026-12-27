@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-27T13:12:14.516Z",
+  "proposalsGeneratedAt": "2026-12-27T13:12:14.512Z",
+  "source": "task-skill-proposals",
+  "activeSkills": [
+    "self-learning",
+    "file-style-conventions",
+    "skill-creator",
+    "skill-usage-insights",
+    "skill-feedback-adaptation",
+    "skill-official-updater",
+    "deployment-practical",
+    "extension-value-audit",
+    "github-actions-ci"
+  ],
+  "ignoredSkills": []
+}

@@ -1,0 +1,148 @@
+[2026-12-25T16:48:12.791Z] Project profile: Throwaway / scripts — No git repository — treated as a scratch workspace. Scratch or non-git layout — minimal extension overhead.
+[2026-12-25T16:48:13.169Z] Attribution v2 hooks installed (claude/cursor/kiro/copilot as enabled).
+[2026-12-25T16:48:13.376Z] Task proposals refreshed locally (1 skills).
+[2026-12-25T16:48:13.401Z] Task skill focus: 6 active, 0 ignored for this task.
+[2026-12-25T16:48:14.562Z] 
+=== Task proposals auto-apply (local workspace) ===
++6 installed, 0 enabled locally: self-learning, file-style-conventions, skill-creator, skill-usage-insights, skill-feedback-adaptation, skill-official-updater
+[2026-12-25T16:48:14.864Z] Official skills SessionStart hook installed.
+[2026-12-25T16:48:14.883Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-25T16:48:14.965Z] Propagated workspace skills to 18 other agent path(s) (cursor/kiro/copilot).
+[2026-12-25T16:48:14.971Z] Task proposals auto-applied (6 installed, 0 enabled).
+[2026-12-25T16:48:22.152Z] Mirrored cost-discipline artifacts: cursor:cli-config.json, cursor:runs.snapshot.json, cursor:task-active-skills.json, cursor:task-proposals-apply-state.json, cursor:task-skill-proposals.json, kiro:cli-config.json, kiro:runs.snapshot.json, kiro:task-active-skills.json, kiro:task-proposals-apply-state.json, kiro:task-skill-proposals.json.
+[2026-12-25T16:48:22.152Z] Propagated focused skill set to 18 Cursor/Kiro/Copilot path(s).
+[2026-12-25T16:48:22.167Z] Filesystem MCP server: active — all agents already configured.
+[2026-12-25T16:48:22.174Z] CLI MCP server: workspace log path refreshed (1 dir(s)).
+[2026-12-25T16:48:22.176Z] CLI loop-guard hook installed.
+[2026-12-25T16:48:22.177Z] CLI MCP server: already configured — agents can connect.
+[2026-12-25T16:48:22.183Z] Dir cache guard hook installed.
+[2026-12-25T16:48:24.464Z] Project profile: user chose Enterprise team
+[2026-12-25T16:48:24.466Z] Host-only mirror cleanup skipped (multi-agent tier or profile not host-only).
+[2026-12-25T16:48:24.466Z] Project profile tier: Enterprise team (locked — notification suppressed).
+[2026-12-25T16:48:24.847Z] Attribution v2 hooks updated (claude/cursor/kiro/copilot as enabled).
+[2026-12-25T16:48:27.189Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-26T16:54:03.865Z] Task proposals refreshed locally (5 skills).
+[2026-12-26T16:54:04.209Z] Task skill focus: 9 active, 0 ignored for this task.
+[2026-12-26T16:54:05.999Z] 
+=== Task proposals auto-apply (local workspace) ===
++3 installed, 0 enabled locally: deployment-practical, extension-value-audit, github-actions-ci
+[2026-12-26T16:54:07.722Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-26T16:54:07.727Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-26T16:54:07.963Z] Propagated workspace skills to 27 other agent path(s) (cursor/kiro/copilot).
+[2026-12-26T16:54:07.978Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-26T16:54:07.979Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-26T16:54:07.980Z] Task proposals auto-applied (3 installed, 0 enabled).
+[2026-12-26T16:54:12.025Z] Mirrored cost-discipline artifacts: cursor:runs.snapshot.json, cursor:task-active-skills.json, cursor:task-skill-proposals.json, kiro:runs.snapshot.json, kiro:task-active-skills.json, kiro:task-skill-proposals.json.
+[2026-12-26T16:54:12.025Z] Propagated focused skill set to 27 Cursor/Kiro/Copilot path(s).
+[2026-12-27T13:12:14.830Z] Branch bootstrap (general): 9 focused skill(s) — installed self-learning, file-style-conventions, skill-creator, skill-usage-insights, skill-feedback-adaptation, skill-official-updater, deployment-practical, extension-value-audit, github-actions-ci.
+[2026-12-27T13:12:17.685Z] Git branch changed: `master` -> `main` (leaving-branch profile was saved on last skill edit).
+[2026-12-27T13:12:17.686Z] No saved skill profile for `main` — offering profile init.
+[2026-12-27T13:12:17.849Z] Branch bootstrap (general): 9 focused skill(s) — installed self-learning, file-style-conventions, skill-creator, skill-usage-insights, skill-feedback-adaptation, skill-official-updater, deployment-practical, extension-value-audit, github-actions-ci.
+[2026-12-27T13:12:24.063Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:24.065Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:24.076Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:24.076Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:29.397Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:29.400Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:29.425Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:29.425Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:35.308Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:35.310Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:35.328Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:35.328Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:40.570Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:40.574Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:40.598Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:40.598Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:46.041Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:46.046Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:46.092Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:46.092Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:50.960Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:50.962Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:50.972Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:50.972Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:56.160Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:12:56.163Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:56.177Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:12:56.178Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:01.364Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:01.368Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:01.391Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:01.392Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:06.584Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:06.587Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:06.603Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:06.604Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:11.755Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:11.757Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:11.778Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:11.778Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:16.960Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:16.963Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:16.995Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:16.995Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:22.093Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:22.095Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:22.109Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:22.109Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:27.270Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:27.273Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:27.288Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:27.288Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:32.426Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:32.428Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:32.444Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:32.445Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:37.592Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:37.593Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:37.609Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:37.609Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:42.781Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:42.783Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:42.797Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:42.797Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:47.975Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:47.977Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:47.992Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:47.993Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:53.175Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:53.178Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:53.198Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:53.198Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:58.358Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:13:58.362Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:58.382Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:13:58.382Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:03.581Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:03.585Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:03.605Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:03.605Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:08.748Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:08.751Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:08.769Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:08.770Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:13.948Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:13.951Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:13.972Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:13.972Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:19.737Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:19.742Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:19.780Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:19.782Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:24.393Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:24.397Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:24.416Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:24.416Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:30.136Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:30.139Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:30.156Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:30.156Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:35.315Z] Cost control hook scripts refreshed across Claude, Cursor, Kiro, and Copilot paths.
+[2026-12-27T13:14:35.319Z] SKILL lint: [warning] extension-value-audit: Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:35.340Z] SKILL lint: [warning] extension-value-audit (cursor): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:35.340Z] SKILL lint: [warning] extension-value-audit (kiro): Description is 788 chars (recommended max 500)
+[2026-12-27T13:14:53.794Z] Git branch changed: `main` -> `master` (leaving-branch profile was saved on last skill edit).
+[2026-12-27T13:14:54.120Z] Switched to `master` — applied profile: +0 skill(s).
+[2026-12-27T13:15:45.865Z] Git branch changed: `master` -> `main` (leaving-branch profile was saved on last skill edit).
+[2026-12-27T13:15:45.874Z] Switched to `main` — applied profile: +0 skill(s).

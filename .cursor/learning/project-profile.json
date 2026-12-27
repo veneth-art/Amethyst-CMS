@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "profileType": "enterprise",
+  "detectedFrom": {
+    "gitRemotes": [],
+    "teamSize": "solo",
+    "aiTools": [
+      "claude"
+    ],
+    "budgetPattern": "none",
+    "hasSharedClaudeSkills": false,
+    "isGitRepo": false,
+    "branchCount": 0,
+    "trackedFileCount": 0,
+    "repoSizeKb": 0,
+    "commitsLast30d": 0,
+    "commitsTotal": 0,
+    "projectAgeDays": 0,
+    "authorCount30d": 0,
+    "activityLevel": "none",
+    "hasAidlcWorkflow": false,
+    "hasPendingProfileInit": false,
+    "remoteReachable": false,
+    "remoteOriginUrl": "",
+    "remoteBranchCount": 0,
+    "remoteAuthors30d": 0,
+    "upstreamAhead": 0,
+    "upstreamBehind": 0,
+    "remoteProbeSource": "none"
+  },
+  "enabledFeatures": {
+    "autoOptimizer": false
+  },
+  "costTracking": "minimal",
+  "confidence": 1,
+  "detectedAt": "2026-12-25T16:48:24.462Z",
+  "appliedAt": "2026-12-25T16:48:24.462Z",
+  "manualOverride": "enterprise",
+  "userPlan": "enterprise-team",
+  "rationale": "No git repository — treated as a scratch workspace. Plan: enterprise team — Enterprise team."
+}
